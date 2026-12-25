@@ -1,7 +1,7 @@
-<h1 align="center">Manikanta Pudi</h1>
+<h1 align="center">Venkata Sateesh Chakka</h1>
 
 <p align="center">
-  <b>AI Engineer</b> · RAG · LLM Agents · Evaluation<br>
+  <b>AI Enthusiast</b> · Data Science · Machine Learning · Python · Data Analysis<br>
   Hyderabad, India
 </p>
 
