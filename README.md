@@ -1,7 +1,7 @@
 <h1 align="center">Venkata Sateesh Chakka</h1>
 
 <p align="center">
-  <b>Python Developer</b> · AI/ML · GPU Computing<br>
+  <b>AI and Data Enthusiast</b> · RAG · LLM Agents <br>
   Hyderabad, India
 </p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-I build Python-based applications and machine-learning systems, with a current focus on AI-driven development, GPU kernel generation, correctness validation, and performance benchmarking.
+I build Python-based applications and machine-learning systems, with a current focus on AI-driven development, kernel generation, correctness validation, and performance benchmarking.
 
 I prefer practical projects with clear functionality, testable results, and documented limitations.
 
@@ -44,8 +44,6 @@ I prefer practical projects with clear functionality, testable results, and docu
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=flat-square)
-![Triton](https://img.shields.io/badge/Triton-6A5ACD?style=flat-square)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
 **Backend & Tools**
 
@@ -59,6 +57,6 @@ I prefer practical projects with clear functionality, testable results, and docu
 
 ## Open To
 
-Entry-level opportunities in **Python Development**, **AI/ML**, and **Software Engineering**.
+**Full-time** — AI/ML, Python and Software Engineering roles.
 
-If you're working on practical Python, machine-learning, or GPU-computing projects, feel free to connect.
+If you're working on practical Python, machine-learning projects, feel free to connect.
