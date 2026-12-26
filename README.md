@@ -1,32 +1,19 @@
 <h1 align="center">Venkata Sateesh Chakka</h1>
-
-<p align="center">
-  <b>AI and Data Enthusiast</b> · RAG · LLM Agents <br>
-  Hyderabad, India
-</p>
-
-<p align="center">
-  <a href="https://venkatasateesh8.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-1F6F4A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/venkata-sateesh-c-26a518290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:cvenkatasateesh8171@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
+<p align="center"><b>AI and Data Enthusiast</b> · Machine Learning · Data Analytics<br>Hyderabad, India</p>
+<p align="center"><a href="https://venkatasateesh8.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-1F6F4A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/venkata-sateesh-c-26a518290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:cvenkatasateesh8171@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a></p>
 ---
-
-I build Python-based applications and machine-learning systems, with a current focus on AI-driven development, kernel generation, correctness validation, and performance benchmarking.
-
-I prefer practical projects with clear functionality, testable results, and documented limitations.
-
----
+I'm interested in using data and AI to solve practical problems. My projects include data collection and analysis, machine learning, NLP and Python-based applications.
+I enjoy exploring how data and AI can be used in practical applications, evaluating results and documenting limitations.
 
 ## Featured Projects
 
-| Project | What it does | Results / Highlights |
+| Project | What it does | Highlights |
 |---|---|---|
-| **[Autonomous GPU Kernel Engineer](https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel-Engineer)** | An agent that generates GPU kernels using an offline strategy library or an optional LLM, checks correctness against a PyTorch reference, benchmarks candidates, and keeps only correct kernels that are at least 1% faster than the current best. Includes a Streamlit dashboard. | **8 operations** · **3 execution paths** (Triton GPU, CUDA C GPU, NumPy CPU emulation). Tesla T4 vector-add baseline: **0.0545 ms**; recorded candidates did not cross the 1% acceptance threshold. |
-| **[Customer Support Ticket Management System](https://github.com/VenkataSateesh8/Support-ticket-system)** | A Python Flask and MySQL REST API for creating and assigning support tickets, tracking priority and status, maintaining comments and history, and generating resolution reports. | Automatic least-loaded agent assignment · Priority-based SLA tracking · JSON and CSV reports. |
-| **[Sentiment Analysis on Restaurant Reviews](https://github.com/VenkataSateesh8/Sentiment-Analysis-on-Restaurant-Reviews)** | Classifies restaurant reviews as positive or negative using text preprocessing and machine-learning models. | **78% test accuracy** with SVC · **74.5%** with Random Forest on a dataset of 1,000 reviews. |
-| **[Grocery Store Database Management System](https://github.com/VenkataSateesh8/Grocery-Store-Database-Management-System)** | A MySQL database project for managing customers, products, suppliers, employees, orders, inventory, and sales analysis. | Database includes **200+ customers**, **50+ products**, and **300+ orders**, with relational constraints and business-analysis queries. |
+| **[Nykaa Products Web Scraping & Analysis](https://github.com/VenkataSateesh8/Nykaa-Products-Webscraping-and-Analysis)** | Scrapes product information from Nykaa’s body-lotion category and explores prices, sizes and brand patterns using Python and data-analysis libraries. | Notebook requests 31 category pages; saved output contains 620 product links and 620 product rows. Brand extraction is currently title-based and documented as a limitation. |
+| **[Restaurant Review Sentiment Analysis](https://github.com/VenkataSateesh8/Sentiment-Analysis-on-Restaurant-Reviews)** | Classifies restaurant reviews as positive or negative using text preprocessing and machine-learning models. | **78% test accuracy** with SVC · **74.5%** with Random Forest on 1,000 reviews. |
+| **[Expense & Budget Management System](https://github.com/VenkataSateesh8/expense-budget-manager)** | A single-user Flask and MySQL application for tracking income, expenses, monthly/category budgets, dashboards and reports. | CRUD workflows · Budget alerts · REST API · CSV export. |
+| **[Stock Portfolio Management System](https://github.com/VenkataSateesh8/stock-portfolio-management-system)** | A single-user Flask and MySQL application for tracking NSE/BSE holdings, buy/sell transactions, portfolio value and profit/loss. | Weighted-average cost · Realized/unrealized P&L · Market-price providers · CSV reports. |
+| **[Autonomous GPU Kernel Engineer](https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel-Engineer)** | An experimental agent that generates GPU-kernel candidates using offline strategies or optional LLM assistance, validates correctness, benchmarks and retains verified improvements. | **8 operations** · **3 execution paths** · Correctness checks · 1% improvement acceptance rule. Physical-GPU timing remains unverified in the repository documentation. |
 
 ---
 
@@ -34,29 +21,18 @@ I prefer practical projects with clear functionality, testable results, and docu
 
 **Programming & Data**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-**AI, Machine Learning & GPU Computing**
+**AI & Machine Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=flat-square)
 
-**Backend & Tools**
+**Application & Development Tools**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
 ## Open To
 
-**Full-time** — AI/ML, Python and Software Engineering roles.
-
-If you're working on practical Python, machine-learning projects, feel free to connect.
+Opportunities in **Data Analytics, Python-related roles and AI/ML**. Interested in working with data, building practical applications and exploring AI-driven solutions.
