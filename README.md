@@ -35,4 +35,4 @@ I enjoy exploring how data and AI can be used in practical applications, evaluat
 
 ## Open To
 
-Opportunities in **Data Analytics, Python-related roles and AI/ML**. Interested in working with data, building practical applications and exploring AI-driven solutions.
+Opportunities in **AI/ML, Data Analytics, and Python-related roles**. Interested in working with data, building practical applications and exploring AI-driven solutions.
